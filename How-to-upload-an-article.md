@@ -17,7 +17,7 @@ In the case of a new edition/addition (see what I did there?) Create a new file 
 ***
 # 2) Adding data to the article
 
-Now you've uploaded your image, you need to add data to the article. Essentially, you need to tell the website what category it is, when it needs to be released, who wrote it, etc. This needs to be done with the special formatter as it has to be done a specific way. This is available at [here](http://backchat.kefw.org/format.html).
+Now you've uploaded your image, you need to add data to the article. Essentially, you need to tell the website what category it is, when it needs to be released, who wrote it, etc. This needs to be done with the special formatter as it has to be done a specific way. This is available [here](http://backchat.kefw.org/format.html).
 
 Copy and paste your article in. If necessary, remove all the newlines and add new ones where necessary (this is useful when your text has a new line every few characters)
 
